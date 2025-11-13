@@ -1,0 +1,49 @@
+2025-11-13 07:34:18,621 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-11-13 07:34:18,649 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-11-13 07:34:20,388 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-11-13 07:34:21,230 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-11-13 07:34:54,707 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-11-13 07:34:54,850 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-11-13 07:34:56,306 - INFO - Phone migrated to 4
+2025-11-13 07:34:56,307 - INFO - Reconnecting to new data center 4
+2025-11-13 07:34:56,490 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-11-13 07:34:56,491 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-11-13 07:34:56,491 - INFO - Connecting to 149.154.167.91:443/TcpFull...
+2025-11-13 07:34:57,971 - INFO - Connection to 149.154.167.91:443/TcpFull complete!
+2025-11-13 07:35:30,524 - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-20' coro=<UpdateMethods._dispatch_update() done, defined at /home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/client/updates.py:525> exception=ValueError('No user has "telegramcontests" as username')>
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/client/updates.py", line 565, in _dispatch_update
+    await builder.resolve(self)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/events/common.py", line 99, in resolve
+    await self._resolve(client)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/events/newmessage.py", line 93, in _resolve
+    await super()._resolve(client)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/events/common.py", line 103, in _resolve
+    self.chats = await _into_id_set(client, self.chats)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/events/common.py", line 33, in _into_id_set
+    chat = await client.get_input_entity(chat)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/client/users.py", line 446, in get_input_entity
+    await self._get_entity_from_string(peer))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "telegramcontests" as username
+2025-11-13 07:36:14,332 - INFO - Connecting to 149.154.167.91:443/TcpFull...
+2025-11-13 07:36:14,475 - INFO - Connection to 149.154.167.91:443/TcpFull complete!
